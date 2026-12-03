@@ -1,0 +1,285 @@
+/* ============================
+   1. Navbar
+============================ */
+/* --- Navbar: small screens --- */
+@media (min-width: 576px) {
+  header .navbar-brand {
+    font-size: 16px;
+  }
+}
+
+/* --- Navbar: medium screens --- */
+@media (min-width: 768px) {
+  header .navbar-brand {
+    font-size: 18px;
+  }
+}
+
+/* --- Navbar: large screens --- */
+@media (min-width: 992px) {
+  :root {
+    --nav-height: 72.8px;
+  }
+
+  header .navbar-brand {
+    font-size: 20px;
+  }
+
+  header .navbar .navbar-nav .nav-link {
+    font-size: 16px;
+  }
+
+  .tournaments {
+    display: none;
+  }
+
+  .footer-nv {
+    border-top: 0;
+  }
+
+  nav .footer-nv i span {
+    display: none;
+  }
+}
+
+/* ============================
+   2. Hero
+============================ */
+/* --- Hero: mobile --- */
+@media (max-width: 575.98px) {
+  #hero .primary-btn,
+  #hero .second-btn {
+    padding: 1rem;
+    margin-top: 10px;
+  }
+
+  #hero .player-badge {
+    padding: .4rem;
+  }
+
+  #hero .player-badge .big {
+    font-size: 14px;
+  }
+
+  #hero .player-badge .small {
+    font-size: 10px;
+  }
+
+  #hero .player-badge i {
+    font-size: 14px;
+  }
+
+  #hero .big-box {
+    gap: 3rem;
+  }
+}
+
+/* --- Hero: small screens --- */
+@media (min-width: 576px) {
+  #hero h1 {
+    font-size: 45px;
+  }
+
+  #hero .row p {
+    font-size: 14px;
+  }
+
+  #hero .box-btn {
+    width: 75%;
+  }
+
+  #hero .primary-btn,
+  #hero .second-btn {
+    width: 50%;
+    font-size: 14px;
+    padding: 0.9rem;
+  }
+}
+
+/* --- Hero: medium screens --- */
+@media (min-width: 768px) {
+  #hero h1 {
+    font-size: 48px;
+  }
+
+  #hero .row p {
+    font-size: 18px;
+  }
+
+  #hero .primary-btn,
+  #hero .second-btn {
+    font-size: 16px;
+  }
+
+  #hero .inner img {
+    aspect-ratio: 5 / 3;
+  }
+
+  #hero .player-badge i {
+    font-size: x-large;
+  }
+}
+
+/* --- Hero: large screens --- */
+@media (min-width: 992px) {
+  #hero {
+    text-align: left;
+  }
+
+  #hero h1 {
+    font-size: 60px;
+  }
+
+  #hero .row p {
+    font-size: 15.5px;
+  }
+
+  #hero .box-btn {
+    width: 100%;
+  }
+
+  #hero .inner img {
+    aspect-ratio: 5 / 4;
+  }
+}
+
+/* ============================
+   3. Latest Games
+============================ */
+/* --- Latest Games: medium screens --- */
+@media (min-width: 768px) {
+  .carousel-buttons .carousel-control-prev,
+  .carousel-buttons .carousel-control-next {
+    width: 55px;
+    height: 55px;
+  }
+}
+
+/* ============================
+   4. What We Do
+============================ */
+/* --- What We Do: large screens --- */
+@media (min-width: 992px) {
+  #what-we-do .row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    margin: 0;
+  }
+
+  #what-we-do .row>.col-6 {
+    display: contents !important;
+  }
+
+  #what-we-do .row>.col-6:nth-child(1)> :nth-child(1) {
+    order: 1;
+  }
+
+  #what-we-do .row>.col-6:nth-child(1)> :nth-child(2) {
+    order: 3;
+  }
+
+  #what-we-do .row>.col-6:nth-child(1)> :nth-child(3) {
+    order: 5;
+  }
+
+  #what-we-do .row>.col-6:nth-child(1)> :nth-child(4) {
+    order: 7;
+  }
+
+  #what-we-do .row>.col-6:nth-child(2)> :nth-child(1) {
+    order: 2;
+  }
+
+  #what-we-do .row>.col-6:nth-child(2)> :nth-child(2) {
+    order: 4;
+  }
+
+  #what-we-do .row>.col-6:nth-child(2)> :nth-child(3) {
+    order: 6;
+  }
+
+  #what-we-do .row>.col-6:nth-child(2)> :nth-child(4) {
+    order: 8;
+  }
+}
+
+/* ============================
+   5. Sponsors
+============================ */
+@media (max-width: 575.98px) {
+  .sponsors-marquee {
+    --sponsors-card-size: 72px;
+    --sponsors-card-gap: 0.75rem;
+    --sponsors-left-duration: 30s;
+    --sponsors-right-duration: 34s;
+  }
+}
+
+/* ============================
+   6. Team Members
+============================ */
+/* --- Team Members: small screens --- */
+@media (min-width: 576px) {
+  #team-members .card.players-card {
+    height: 300px;
+  }
+}
+
+/* --- Team Members: medium screens --- */
+@media (min-width: 768px) {
+  #team-members .card.players-card {
+    height: 320px;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  #team-members .card-content h3 {
+    font-size: 16px !important;
+  }
+}
+
+/* ============================
+   7. Footer
+============================ */
+/* --- Footer: medium screens --- */
+@media (min-width: 768px) {
+  footer h4,
+  footer a.navbar-brand,
+  footer a {
+    font-size: 19px;
+  }
+
+  footer ul a {
+    font-size: 15px;
+  }
+}
+
+/* --- Footer: large screens --- */
+@media (min-width: 992px) {
+  footer h4,
+  footer a.navbar-brand,
+  footer a {
+    font-size: 20px;
+  }
+
+  footer ul a {
+    font-size: 16px;
+  }
+}
+
+/* --- Carousel overlays: touch devices --- */
+@media (hover: none) {
+  .box-badges {
+    top: 8px;
+  }
+
+  .sb-carousel-item {
+    bottom: 15px;
+    left: 25px;
+  }
+
+  #latest-games .layer::after {
+    opacity: 1;
+  }
+}
